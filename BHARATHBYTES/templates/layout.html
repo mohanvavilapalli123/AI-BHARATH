@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Content Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="logo">Antigravity Content</div>
+        <nav class="nav">
+            <a href="/" class="nav-link {% if page == 'dashboard' %}active{% endif %}">Dashboard</a>
+            <a href="/create" class="nav-link {% if page == 'create' %}active{% endif %}">AI Helper</a>
+            <a href="/transform" class="nav-link {% if page == 'transform' %}active{% endif %}">Transformer</a>
+            <a href="/discovery" class="nav-link {% if page == 'discovery' %}active{% endif %}">Discovery</a>
+            <a href="/personalization"
+                class="nav-link {% if page == 'personalization' %}active{% endif %}">Personalization</a>
+            <a href="/schedule" class="nav-link {% if page == 'schedule' %}active{% endif %}">Planning</a>
+            <a href="/analytics" class="nav-link {% if page == 'analytics' %}active{% endif %}">Analytics</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>Workflow Assistant</h1>
+        </header>
+        <div class="content-area">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <script>
+        // Simple JS for interactivity
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+.card {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #27272a;
+    font-weight: 600;
+    color: #fafafa;
+    font-size: 1rem;
+}
+
+.body {
+    padding: 20px;
+    flex: 1;
+    color: #a1a1aa;
+}

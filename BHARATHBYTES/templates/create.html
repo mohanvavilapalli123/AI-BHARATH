@@ -1,0 +1,43 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>AI Content Creator</h2>
+<div class="card">
+    <label>Content Type</label>
+    <select id="contentType">
+        <option>Blog Post</option>
+        <option>Social Media Caption</option>
+        <option>Video Script</option>
+        <option>Email Draft</option>
+    </select>
+
+    <label>Topic / Prompt</label>
+    <textarea id="prompt" rows="5" placeholder="What should this content be about?"></textarea>
+
+    <button onclick="generateContent()">Generate Content</button>
+</div>
+
+<div id="result" class="card" style="margin-top: 24px; display: none;">
+    <!-- Result will appear here -->
+</div>
+
+<script>
+    async function generateContent() {
+        const prompt = document.getElementById('prompt').value;
+        const type = document.getElementById('contentType').value;
+        const resultDiv = document.getElementById('result');
+
+        resultDiv.style.display = 'block';
+        resultDiv.innerHTML = 'Generating...';
+
+        const response = await fetch('/api/generate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ prompt, type })
+        });
+
+        const data = await response.json();
+        resultDiv.innerHTML = data.result;
+    }
+</script>
+{% endblock %}

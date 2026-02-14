@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="welcome">
+    <h2>Good evening, User</h2>
+    <p>Ready to create some amazing content today?</p>
+</div>
+
+<div class="stats-grid">
+    <div class="card">
+        <div class="stat-value">24</div>
+        <div class="stat-label">Posts this month</div>
+    </div>
+    <div class="card">
+        <div class="stat-value">+12%</div>
+        <div class="stat-label">Engagement vs last week</div>
+    </div>
+    <div class="card">
+        <div class="stat-value">8</div>
+        <div class="stat-label">Upcoming posts</div>
+    </div>
+</div>
+
+<div class="card" style="margin-top: 24px;">
+    <h3>Recent Activity</h3>
+    <ul>
+        <li>Created "Top 10 AI Tools" blog post - <small>2h ago</small></li>
+        <li>Scheduled Instagram carousel - <small>5h ago</small></li>
+        <li>Analyzed LinkedIn performance - <small>1d ago</small></li>
+    </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #09090b;
+    color: #fafafa;
+}
+
+.mainContent {
+    margin-left: 250px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.contentArea {
+    padding: 32px;
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
